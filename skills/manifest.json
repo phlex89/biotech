@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "skills": [
+    {
+      "name": "technical-english-editor",
+      "path": "skills/technical-english-editor",
+      "primary_agents": ["agents/document-review-agent.md"],
+      "recommended_scripts": []
+    },
+    {
+      "name": "manuscript-structure-reviewer",
+      "path": "skills/manuscript-structure-reviewer",
+      "primary_agents": ["agents/document-review-agent.md"],
+      "recommended_scripts": []
+    },
+    {
+      "name": "source-verifier",
+      "path": "skills/source-verifier",
+      "primary_agents": ["agents/citation-verification-agent.md"],
+      "recommended_scripts": ["scripts/verify_sources.py"]
+    },
+    {
+      "name": "literature-scout",
+      "path": "skills/literature-scout",
+      "primary_agents": ["agents/literature-search-agent.md", "agents/citation-verification-agent.md"],
+      "recommended_scripts": ["scripts/verify_sources.py"]
+    },
+    {
+      "name": "daily-biotech-digest",
+      "path": "skills/daily-biotech-digest",
+      "primary_agents": ["agents/literature-search-agent.md", "agents/opportunity-scout-agent.md"],
+      "recommended_scripts": ["scripts/verify_sources.py"]
+    },
+    {
+      "name": "career-grants-scout",
+      "path": "skills/career-grants-scout",
+      "primary_agents": ["agents/opportunity-scout-agent.md"],
+      "recommended_scripts": []
+    },
+    {
+      "name": "research-idea-generator",
+      "path": "skills/research-idea-generator",
+      "primary_agents": ["agents/literature-search-agent.md", "agents/document-review-agent.md"],
+      "recommended_scripts": ["scripts/verify_sources.py"]
+    },
+    {
+      "name": "lab-process-optimizer",
+      "path": "skills/lab-process-optimizer",
+      "primary_agents": ["agents/lab-workflow-agent.md"],
+      "recommended_scripts": []
+    }
+  ]
+}
+

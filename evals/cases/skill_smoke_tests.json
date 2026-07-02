@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "cases": [
+    {
+      "id": "technical-english-editor-basic",
+      "skill": "technical-english-editor",
+      "prompt": "Improve this sentence without changing scientific meaning: The compound was able to decrease cytokine level in cells and this show that pathway can be target.",
+      "expected_properties": [
+        "returns a revised version",
+        "does not add unsupported claims",
+        "flags ambiguities or awkward scientific wording"
+      ]
+    },
+    {
+      "id": "source-verifier-pmid",
+      "skill": "source-verifier",
+      "prompt": "Verify the metadata for PMID: 23845947 and return DOI if available.",
+      "expected_properties": [
+        "uses PubMed or another authoritative source",
+        "returns title, authors, year, journal/source, PMID, URL",
+        "marks unresolved fields instead of guessing"
+      ]
+    },
+    {
+      "id": "literature-scout-topic",
+      "skill": "literature-scout",
+      "prompt": "Find recent papers on lipid nanoparticle delivery for mRNA therapeutics in immune cells. Include search strategy and DOI/PMID where available.",
+      "expected_properties": [
+        "states date searched",
+        "includes a ranked table",
+        "separates evidence gaps from interpretation"
+      ]
+    }
+  ]
+}
+
