@@ -30,7 +30,16 @@
         "includes a ranked table",
         "separates evidence gaps from interpretation"
       ]
+    },
+    {
+      "id": "multi-perspective-research-brief-topic",
+      "skill": "multi-perspective-research-brief",
+      "prompt": "Create a multi-perspective pre-writing brief for using organoid models to prioritize oncology drug combinations. Mark unverified claims and produce a verification queue.",
+      "expected_properties": [
+        "selects domain-relevant perspectives",
+        "includes a contradiction map and blind spots",
+        "marks unverified claims and routes them to source verification"
+      ]
     }
   ]
 }
-

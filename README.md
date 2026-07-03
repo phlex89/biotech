@@ -50,10 +50,12 @@ prompts/                  Reusable prompt snippets and templates
 1. Pick the narrowest skill that fits the task.
 2. Keep confidential or unpublished material local unless the researcher
    explicitly approves external tools.
-3. Verify scientific claims and citations through primary scholarly sources
+3. For broad or strategic research questions, use a multi-perspective
+   pre-writing pass before drafting a long synthesis.
+4. Verify scientific claims and citations through primary scholarly sources
    whenever possible.
-4. Separate source evidence from interpretation.
-5. Return actionable outputs: tables, checklists, ranked findings, rewritten
+5. Separate source evidence from interpretation.
+6. Return actionable outputs: tables, checklists, ranked findings, rewritten
    text, and explicit next steps.
 
 ## Installed Skills
@@ -64,6 +66,7 @@ The initial skill families are:
 - `manuscript-structure-reviewer`
 - `source-verifier`
 - `literature-scout`
+- `multi-perspective-research-brief`
 - `daily-biotech-digest`
 - `career-grants-scout`
 - `research-idea-generator`

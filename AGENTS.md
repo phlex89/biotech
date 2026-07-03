@@ -33,6 +33,7 @@ When searching or verifying scientific literature:
 
 - Prefer primary scholarly sources and reputable databases such as PubMed, Europe PMC, Semantic Scholar, OpenAlex, Crossref, publisher pages, clinical trial registries, and official funding portals.
 - For biomedical and biotech topics, PubMed/PMC and DOI verification should usually be part of the workflow.
+- For broad exploratory questions, review angles, grant framing, or strategic decisions, start with a multi-perspective pre-writing pass before drafting a long synthesis.
 - Use commercial or web tools such as Elicit, Scite, Consensus, SciSpace, ResearchRabbit, Connected Papers, Rayyan, Covidence, NotebookLM, or BioRender as complements, not unquestioned authorities.
 - Report search strategy when relevant: query terms, inclusion/exclusion criteria, date searched, databases/tools used, and known limitations.
 - For source verification, classify each reference or claim as one of:
@@ -50,6 +51,7 @@ Initial skill families to build:
 - `manuscript-structure-reviewer`: review paper/review structure, flow, argument, title, abstract, figure legends, and journal fit.
 - `source-verifier`: verify references, DOI/PMID metadata, citation accuracy, and claim-source alignment.
 - `literature-scout`: find relevant papers, reviews, methods, datasets, and reference clusters for a topic.
+- `multi-perspective-research-brief`: create STORM-style pre-writing briefs that map perspectives, contradictions, blind spots, and verification queues.
 - `daily-biotech-digest`: monitor selected topics and produce short recurring digests.
 - `career-grants-scout`: find and filter jobs, fellowships, grants, and company opportunities.
 - `research-idea-generator`: propose research questions, experiments, review angles, and startup ideas from documents plus recent literature.

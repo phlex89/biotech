@@ -18,6 +18,7 @@ Use `--copy` for a static install.
 | `manuscript-structure-reviewer` | Review manuscript structure, argument, title, abstract, figures, and journal fit. |
 | `source-verifier` | Verify references, DOI/PMID metadata, and claim-source alignment. |
 | `literature-scout` | Find and rank relevant literature, reviews, methods, datasets, and reference clusters. |
+| `multi-perspective-research-brief` | Create STORM-style pre-writing briefs with perspectives, contradictions, blind spots, and verification queues. |
 | `daily-biotech-digest` | Produce concise recurring or one-off digests for approved topic filters. |
 | `career-grants-scout` | Find and screen jobs, fellowships, grants, and company opportunities. |
 | `research-idea-generator` | Generate research questions, experiments, review angles, and startup ideas. |
@@ -33,4 +34,3 @@ Every skill should include:
 - a concrete output format;
 - quality checks;
 - confidentiality and citation safeguards when relevant.
-

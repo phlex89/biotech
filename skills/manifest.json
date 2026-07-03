@@ -26,6 +26,12 @@
       "recommended_scripts": ["scripts/verify_sources.py"]
     },
     {
+      "name": "multi-perspective-research-brief",
+      "path": "skills/multi-perspective-research-brief",
+      "primary_agents": ["agents/multi-perspective-research-agent.md", "agents/literature-search-agent.md", "agents/citation-verification-agent.md"],
+      "recommended_scripts": ["scripts/verify_sources.py"]
+    },
+    {
       "name": "daily-biotech-digest",
       "path": "skills/daily-biotech-digest",
       "primary_agents": ["agents/literature-search-agent.md", "agents/opportunity-scout-agent.md"],
@@ -51,4 +57,3 @@
     }
   ]
 }
-

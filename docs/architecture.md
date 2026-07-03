@@ -71,6 +71,7 @@ script help text.
 Use multi-agent parallelism only when it reduces time or improves coverage.
 Good slices are:
 
+- multi-perspective pre-writing;
 - literature search;
 - source verification;
 - opportunity screening;
@@ -81,6 +82,18 @@ Keep the orchestrator responsible for scientific judgment, conflict resolution,
 and final synthesis. Delegated agents should return evidence, sources, commands
 run, files changed, and unresolved risks.
 
+## STORM-Style Pre-Writing
+
+For broad research questions, review angles, grant framing, or strategic biotech
+decisions, use a pre-writing pass before drafting. The pass should identify
+domain-relevant perspectives, map contradictions, surface blind spots, and create
+a verification queue for `literature-scout` and `source-verifier`.
+
+This workflow is useful for breadth and framing, but it is not source
+verification. Agreement between perspectives is only a signal to check, and
+unverified claims must stay marked as unverified until DOI/PMID, PubMed,
+Crossref, publisher, registry, or other authoritative checks support them.
+
 ## Confidentiality
 
 Do not upload unpublished manuscripts, peer review material, grant applications,
@@ -89,4 +102,3 @@ unless the user explicitly confirms that it is allowed.
 
 If confidentiality status is unclear, work locally and ask before using external
 search, hosted AI tools, or file-upload services.
-
